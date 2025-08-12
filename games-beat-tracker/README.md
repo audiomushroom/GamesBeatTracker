@@ -1,36 +1,116 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GamesBeat Tracker 🎮
 
-## Getting Started
+A modern web application for tracking your completed video games, similar to Backloggd. Built with Next.js, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## Features ✨
+
+- **Game Search**: Search for games to add to your collection
+- **Completed Games List**: Track all the games you've finished
+- **Game Ratings**: Rate your completed games with a 5-star system
+- **Game Details**: Store platform, genre, and completion date information
+- **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
+- **Modern UI**: Clean, intuitive interface with smooth animations
+
+## Tech Stack 🛠️
+
+- **Frontend**: Next.js 15 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Heroicons
+- **State Management**: React Hooks (useState)
+
+## Getting Started 🚀
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone <your-repo-url>
+cd games-beat-tracker
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Usage 📖
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Adding Games to Your Collection
 
-## Learn More
+1. Use the search bar to find games
+2. Click "Add to Completed" on any game you want to track
+3. The game will be added to your completed games list
 
-To learn more about Next.js, take a look at the following resources:
+### Managing Your Collection
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Rate Games**: Click on the star rating system to give games 1-5 stars
+- **Remove Games**: Click the "Remove" button to delete games from your list
+- **View Details**: See platform, genre, and completion date for each game
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Search Functionality
 
-## Deploy on Vercel
+- Type game names in the search bar
+- Press Enter or click Search to find games
+- Currently uses mock data (can be integrated with real game APIs)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Structure 📁
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+├── app/
+│   ├── layout.tsx      # Root layout component
+│   ├── page.tsx        # Main page with game tracking interface
+│   └── globals.css     # Global styles and Tailwind imports
+├── components/         # Reusable components (future)
+└── types/             # TypeScript type definitions (future)
+```
+
+## Future Enhancements 🚧
+
+- [ ] Integration with real game databases (IGDB, RAWG)
+- [ ] User authentication and profiles
+- [ ] Game wishlist functionality
+- [ ] Playtime tracking
+- [ ] Game reviews and notes
+- [ ] Export/import functionality
+- [ ] Dark mode support
+- [ ] Mobile app version
+
+## Contributing 🤝
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## License 📄
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Acknowledgments 🙏
+
+- Inspired by [Backloggd](https://www.backloggd.com/)
+- Built with [Next.js](https://nextjs.org/)
+- Styled with [Tailwind CSS](https://tailwindcss.com/)
+- Icons from [Heroicons](https://heroicons.com/)
+
+---
+
+Happy gaming! 🎮✨
